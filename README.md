@@ -1,1 +1,1 @@
-# yekta-apartman
+# yekta-apartmani
